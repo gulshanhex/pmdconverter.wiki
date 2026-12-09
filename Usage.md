@@ -1,0 +1,32 @@
+# Usage
+
+```sh
+pmdconverter convert photo.jpg --output photo.pmd
+pmdconverter convert book.pdf --pages 1-3,5 --out-dir pages
+pmdconverter convert a.png b.jpg --output images.zip
+pmdconverter templates a4-portrait --output blank.pmd
+pmdconverter inspect photo.pmd
+pmdconverter web --no-open
+pmdconverter studio --no-open
+```
+
+Both `pmdconverter` and `pmd-converter` launch the same toolbox. Existing outputs need `--force`; use `--json` for machine-readable results. Encrypted PDF passwords can be provided through `PMD_PASSWORD` or the dashboard's masked prompt.
+
+## Python
+
+```sh
+python -m pmd_converter photo.png --output photo.pmd
+python -m pmd_converter book.pdf --output pages.zip
+```
+
+The Python API preserves `convert_image`; see [API examples](https://github.com/gulshanhex/pmdconverter/blob/main/python/README.md) for current options and PDF page selection.
+
+## Word and browser tools
+
+Open the installed workspace and choose Word to PMD. DOC/DOCX renders locally to PDF, then shares the PDF preview, page selection and PMD/ZIP pipeline. Check fonts and pagination before export. The hosted version downloads fixed app assets but does not upload document contents.
+
+## Studio
+
+Start from one of 50 editable starter designs or a blank preset. Edit placeholder copy before print. Add text/images/shapes, import fonts, lock/hide layers and duplicate pages. Save a project backup; it includes editable data and assets. Each export produces one flattened image per PMD page.
+
+[[Troubleshooting]] · [Browser tutorials](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/)
