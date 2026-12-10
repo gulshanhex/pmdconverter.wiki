@@ -30,3 +30,7 @@ Open the installed workspace and choose Word to PMD. DOC/DOCX renders locally to
 Start from one of 50 editable starter designs or a blank preset. Edit placeholder copy before print. Add text/images/shapes, import fonts, lock/hide layers and duplicate pages. Save a project backup; it includes editable data and assets. Each export produces one flattened image per PMD page.
 
 [[Troubleshooting]] · [Browser tutorials](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/)
+
+## Page setup and precise placement
+
+Choose **Custom page size** on Studio home or **Page setup** in a draft. Set width/height in mm, inches or points, switch orientation and choose whether to scale artwork. The change applies to every side/page and supports undo, autosave and backup recovery. Turn on **Snap** for a 1, 5 or 10 pt grid; Alt temporarily bypasses snapping. Guides and grid do not appear in exported PMDs.
