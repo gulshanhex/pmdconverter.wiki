@@ -42,3 +42,7 @@ The current section has a colored navigation pill. The sun/moon icon switches th
 ## Right-click and touch quick actions
 
 Right-click a canvas element, layer or page tab, or use the Quick actions toolbar button on a phone. Copy/cut/paste layers between pages of the same draft; duplicate, lock/hide, reorder, insert elements, adjust pages, undo/redo, fit, preview/export and save an editable backup. Shift+F10 opens the canvas menu, arrow keys navigate, and Escape or Close dismisses it. Text inputs retain the browser editing menu. Photos and fonts are preserved through saves and backups, including older Blob-based drafts.
+
+## Word from the terminal toolbox
+
+Choose **Word → PMD (DOC / DOCX)** or run `pmd-converter word`. This launches the bundled local Word browser page for DOC/DOCX rendering, preview, page selection and PMD/ZIP export. It works offline after installation. It is not a native command-line Word renderer; native Python continues to handle image/PDF conversion independently.
