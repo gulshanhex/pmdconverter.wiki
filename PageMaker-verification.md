@@ -7,7 +7,14 @@ A structurally valid PMD is not the same as a file opened successfully in Adobe 
 3. Confirm the page opens, the artwork remains visible without the original assets, and **Document Setup** shows the intended page size. For a front/back design, check both files.
 4. Record the exact converter version, Windows/PageMaker version, input type and any error code. Test a fresh export from the build you intend to use; passing a packaged sample does not certify every conversion.
 
-Each exported PMD page contains flattened artwork. Open the Studio project backup—not the PMD—to edit individual layers.
+## What you can edit after export
+
+Each PMD page from a conversion or Studio export contains a single flattened artwork image. The text, shapes and photos inside that image are not separate, editable PageMaker objects.
+
+- **In PageMaker:** After the PMD opens successfully, the expected workflow is to select the graphic as one object and move or resize the whole image. Add new text, shapes or images as separate PageMaker objects, on a new layer if you want to keep them separate. Adding a layer does not unlock the original artwork.
+- **In Design Studio:** To change an existing Studio heading, recolor a shape, resize an individual photo, or reorder existing layers, open the Studio draft or import its editable backup, make changes, and export a new PMD. Text already baked into an imported PDF or image is not recovered as editable text.
+
+Opening the export and editing it in native PageMaker 7 remain unverified for these generated files. To test the workflow, select the graphic with the Pointer tool, resize it, add a new text box on a separate layer, then save a copy and reopen it.
 
 ## What the project has tested
 
