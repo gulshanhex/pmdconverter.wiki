@@ -1,4 +1,6 @@
-# Usage
+# CLI and local browser workflows
+
+Choose **CLI** for scripts, **local web** for preview and Word/Studio, or **[Native Python](Native-Python)** for PDF/image conversion without Node. Run `pmd-converter --help` to see the options supported by your installed version.
 
 ```sh
 pmdconverter convert photo.jpg --output photo.pmd
@@ -23,13 +25,15 @@ The Python API preserves `convert_image`; see [API examples](https://github.com/
 
 ## Word and browser tools
 
+Preview the actual page layout before exporting. For DOC files that can only be read as plain text, save as DOCX or export a PDF from Word to preserve the layout.
+
 Open the installed workspace and choose Word to PMD. DOC/DOCX renders locally to PDF, then shares the PDF preview, page selection and PMD/ZIP pipeline. Check fonts and pagination before export. The hosted version downloads fixed app assets but does not upload document contents.
 
 ## Studio
 
 Start from one of 50 editable starter designs or a blank preset. Edit placeholder copy before print. Add text/images/shapes, import fonts, lock/hide layers and duplicate pages. Save a project backup; it includes editable data and assets. Each export produces one flattened image per PMD page.
 
-[[Troubleshooting]] · [Browser tutorials](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/)
+[Troubleshooting](Troubleshooting) · [Browser tutorials](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/)
 
 ## Page setup and precise placement
 

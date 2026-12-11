@@ -1,4 +1,6 @@
-# Troubleshooting
+# Troubleshooting the engine and local tools
+
+Start with `pmd-converter --version` and `pmd-converter doctor`. If a browser app on loopback cannot open, keep its terminal running, use the exact URL printed, and try a different port only if that port is in use. Use your original port when recovering drafts.
 
 - **Setup fails:** read the first failed step, check the supported Node version, npm/Git access and native dependency installation. The installer does not declare success after a failed check.
 - **Word fonts or pagination differ:** Word rendering uses browser fonts, not Microsoft Word. Install the required font or use a PDF exported from Word for exact source pagination. Inspect Hindi/other scripts, tables and page breaks in the PDF preview.
@@ -8,5 +10,7 @@
 - **Draft missing:** return to the same browser, origin and port. Import a project backup when moving domains. Clearing browser data deletes drafts.
 - **Save failure/conflict:** use Retry/Backup or make a conflict copy. Do not clear storage before recovering the draft.
 - **PageMaker compatibility:** byte/container tests are not a substitute for opening the file in your PageMaker installation. Consult the release verification notes for the platforms actually exercised.
+
+[PageMaker acceptance checklist](PageMaker-verification)
 
 [Report an issue](https://github.com/gulshanhex/pmdconverter/issues) with version, OS, error and a synthetic reproducer. Do not attach confidential files.
