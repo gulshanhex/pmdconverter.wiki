@@ -31,7 +31,7 @@ Open the installed workspace and choose Word to PMD. DOC/DOCX renders locally to
 
 ## Studio
 
-Start from one of 50 editable starter designs or a blank preset. Edit placeholder copy before print. Add text/images/shapes, import fonts, lock/hide layers and duplicate pages. Save a project backup; it includes editable data and assets. Each export produces one flattened image per PMD page. In PageMaker, a successfully opened export is meant to be moved or resized as a whole graphic; new text and shapes can be added as separate objects. To edit existing pieces of a Studio design, reopen the draft or its backup. See [what you can edit after export](PageMaker-verification#what-you-can-edit-after-export).
+Each Studio export produces one flattened image per PMD page. In PageMaker, a successfully opened export is meant to be moved or resized as a whole graphic; new text and shapes can be added as separate objects. See [what you can edit after export](PageMaker-verification#what-you-can-edit-after-export).
 
 [Troubleshooting](Troubleshooting) · [Browser tutorials](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/)
 
