@@ -31,6 +31,8 @@ Open the installed workspace and choose Word to PMD. DOC/DOCX renders locally to
 
 ## Studio
 
+Design Studio creates new layouts from scratch or from a Studio starter design. It reopens its own drafts and `.pmd-studio.json` backups, but it cannot open, import, or edit existing `.pmd` files. Export creates a new PMD with one flattened image per Studio page.
+
 Each Studio export produces one flattened image per PMD page. In PageMaker, a successfully opened export is meant to be moved or resized as a whole graphic; new text and shapes can be added as separate objects. See [what you can edit after export](PageMaker-verification#what-you-can-edit-after-export).
 
 [Troubleshooting](Troubleshooting) · [Browser tutorials](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/)

@@ -20,6 +20,6 @@ convert_image("photo.png", "photo.pmd")
 convert_pdf("book.pdf", "pages.zip", pages="1,3-5", dpi=120)
 ```
 
-This package does not provide a Word renderer. Use [the browser Word tool](https://pmdconverter-site.joanyadams3.workers.dev/word-to-pmd-converter/) or export a PDF from Word first. Compatible Pillow/PDFium wheels are needed for your platform; native Android Python is not verified. Use [Termux instructions](https://github.com/gulshanhex/pmdconverter/blob/main/docs/termux.md) for the separate Node-based path.
+This package does not provide a Word renderer. Use [the browser Word tool](https://pmdconverter-site.joanyadams3.workers.dev/word-doc-and-docx-to-pagemaker-7-pmd-converter/) or export a PDF from Word first. Compatible Pillow/PDFium wheels are needed for your platform; native Android Python is not verified. Use [Termux instructions](https://github.com/gulshanhex/pmdconverter/blob/main/docs/termux.md) for the separate Node-based path.
 
 [Full Python API and source tests](https://github.com/gulshanhex/pmdconverter/blob/main/python/README.md) · [Verify output](PageMaker-verification)
