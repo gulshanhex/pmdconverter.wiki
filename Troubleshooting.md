@@ -9,8 +9,13 @@ Start with `pmd-converter --version` and `pmd-converter doctor`. If a browser ap
 - **Hosted export blocked offline:** reconnect for same-origin verification, or use the installed loopback app for offline conversion. Draft editing and saving remain local.
 - **Draft missing:** return to the same browser, origin and port. Import a project backup when moving domains. Clearing browser data deletes drafts.
 - **Save failure/conflict:** use Retry/Backup or make a conflict copy. Do not clear storage before recovering the draft.
+- **Termux native dependency failure:** first upgrade packages and confirm Node 24.22.3+; ensure optional Sharp WASM dependencies are installed, then rerun doctor. See [Termux](Termux).
 - **PageMaker compatibility:** byte/container tests are not a substitute for opening the file in your PageMaker installation. Consult the release verification notes for the platforms actually exercised.
 
 [PageMaker acceptance checklist](PageMaker-verification)
 
 [Report an issue](https://github.com/gulshanhex/pmdconverter/issues) with version, OS, error and a synthetic reproducer. Do not attach confidential files.
+
+[Official site](https://pmdconverter.app/) · [Browser tutorials](https://pmdconverter.app/tutorials/)
+
+- **Release package hash differs:** stop, download the exact matching archive and its SHA-256 file again from [GitHub Releases](https://github.com/gulshanhex/pmdconverter/releases). Do not install a mismatched file.

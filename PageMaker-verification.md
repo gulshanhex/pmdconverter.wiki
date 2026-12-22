@@ -12,10 +12,12 @@ A structurally valid PMD is not the same as a file opened successfully in Adobe 
 Each PMD page from a conversion or Studio export contains a single flattened artwork image. The text, shapes and photos inside that image are not separate, editable PageMaker objects.
 
 - **In PageMaker:** After the PMD opens successfully, the expected workflow is to select the graphic as one object and move or resize the whole image. Add new text, shapes or images as separate PageMaker objects, on a new layer if you want to keep them separate. Adding a layer does not unlock the original artwork.
-Opening the export and editing it in native PageMaker 7 remain unverified for these generated files. To test the workflow, select the graphic with the Pointer tool, resize it, add a new text box on a separate layer, then save a copy and reopen it.
+The project owner previously confirmed native Adobe PageMaker 7 opening of generated PMDs and all shipped blank templates. Individual new exports and receiver installations still need their own acceptance tests. To test this workflow, select the graphic with the Pointer tool, resize it, add a new text box on a separate layer, then save a copy and reopen it.
 
 ## What the project has tested
 
-Mac and Windows CLI conversion, CI, browser downloads and container checks have evidence; Android CLI coverage is from a Termux emulator. Physical Android installation and native opening in PageMaker 7 are not claimed. See the [verification record](https://github.com/gulshanhex/pmdconverter/blob/main/docs/verification.md) for exact scope.
+Mac and Windows CLI conversion, CI, browser downloads and container checks have evidence; Android CLI coverage is from a Termux emulator. Physical Android installation and independent native acceptance of every current build are not claimed. Previous owner-manual native opening is distinct from automated geometry tests. See the [verification record](https://github.com/gulshanhex/pmdconverter/blob/main/docs/verification.md) for exact scope.
 
 [Report an engine issue](https://github.com/gulshanhex/pmdconverter/issues) with a synthetic sample and the exact error; do not attach private documents.
+
+[Official site](https://pmdconverter.app/) · [Browser tutorials](https://pmdconverter.app/tutorials/)
